@@ -250,6 +250,7 @@ workflows are on the default branch, `gh workflow run` / `gh run watch` against 
 
 ## Authoritative repository docs
 
+- Shared delivery workflow: https://github.com/frasermolyneux/.github/blob/main/docs/delivery-workflow.md
 - `README.md`
 - `docs/repository-standards.md` - managed-files contract, Checkov rendering and write gates.
 - `docs/plans/estate-analysis-alignment.md` - planned estate-wide analysis migration; not the
